@@ -1,0 +1,78 @@
+Here is a complete standard Privacy Policy draft designed for a software development company.
+
+Disclaimer: This is a general template for informational purposes. Because privacy laws (like GDPR, CCPA, etc.) vary based on where your company and users are located, it's always a good idea to have a legal professional review your final text.
+
+Privacy Policy for Bitcode
+Effective Date: August 4 2026
+
+Last Updated: August 4 2026
+
+At Bitcode ("we," "our," or "us"), we are committed to protecting your privacy and ensuring a transparent relationship with our users, clients, and visitors. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website, use our software products, or engage our software development services.
+
+1. Information We Collect
+We collect information to provide better services to our users. The types of information we collect include:
+
+A. Information You Provide to Us
+Contact & Account Information: Name, email address, phone number, company name, billing address, and account credentials when you request a quote, create an account, or contact support.
+
+Project & Content Data: Software specifications, feedback, files, or repository access shared with us to deliver custom software solutions.
+
+Payment Information: Payment details (e.g., credit card info or bank details) processed securely through third-party payment gateways.
+
+B. Information Automatically Collected
+Usage & Technical Data: IP address, browser type, operating system, device identifiers, referring URLs, and interaction patterns within our web applications or software tools.
+
+Cookies & Tracking: Data collected through cookies, web beacons, and local storage to keep you logged in, analyze performance, and improve functionality.
+
+2. How We Use Your Information
+We use the collected information for the following purposes:
+
+Service Delivery: To build, operate, maintain, and support our software applications and services.
+
+Communication: To respond to inquiries, send project updates, provide technical support, and send administrative messages.
+
+Improvement & Optimization: To analyze usage trends, fix bugs, and optimize application performance.
+
+Security & Compliance: To prevent fraud, protect against unauthorized access, enforce our terms, and comply with legal requirements.
+
+3. How We Share Your Information
+We do not sell, rent, or trade your personal data. We may share information only under the following circumstances:
+
+Service Providers: With trusted third-party vendors (such as cloud hosting providers, analytics services, or payment processors) who assist us in operating our business under strict confidentiality agreements.
+
+Business Transfers: In connection with a merger, acquisition, restructuring, or sale of company assets.
+
+Legal Requirements: If required by law, subpoena, or government order, or to protect the rights, safety, and property of Bitcode, our clients, or the public.
+
+4. Data Retention & Security
+Security Measures: We implement reasonable technical and organizational safeguards (including encryption, access controls, and secure server hosting) to protect your data from loss, misuse, or unauthorized access.
+
+Retention: We retain your personal data only as long as necessary to fulfill the purposes for which it was collected, resolve disputes, and satisfy legal or accounting requirements.
+
+5. Cookies & Tracking Controls
+You can instruct your browser to refuse all cookies or to indicate when a cookie is being sent. However, disabling cookies may limit your ability to use certain features of our web applications and platforms.
+
+6. Your Rights & Choices
+Depending on your jurisdiction (such as under GDPR or CCPA/CPRA), you may have the following rights regarding your personal data:
+
+Access & Portability: Request a copy of the personal data we hold about you.
+
+Correction: Request that we update or correct inaccurate data.
+
+Deletion: Request that we delete your personal data ("Right to be Forgotten").
+
+Opt-Out: Unsubscribe from marketing communications at any time using the link provided in our emails.
+
+To exercise any of these rights, please contact us at [Insert Contact Email].
+
+7. Third-Party Links & Services
+Our website or software products may contain links to external sites or third-party tools (such as APIs, frameworks, or third-party SDKs). We are not responsible for the privacy practices or content of those third parties.
+
+8. Children's Privacy
+Our services are not intended for individuals under the age of 13 (or 16 in certain jurisdictions). We do not knowingly collect personal data from children. If you believe a child has provided us with their data, please contact us to have it removed.
+
+9. Changes to This Privacy Policy
+We may update this Privacy Policy periodically to reflect changes in our software practices or legal requirements. We will notify you of updates by posting the revised version with a new "Last Updated" date on our website.
+
+10. Contact Us
+If you have any questions, concerns, or requests regarding this Privacy Policy, please reach out to us:
